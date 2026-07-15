@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--==title==========================================================-->
+    <title>Gift Shop</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="images/fav-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/all.min.css">
+</head>
+
+<body>
+
+    <section id="main">
+        <!-- btns -->
+        <input type="checkbox" name="menu-btn" id="menu-btn" />
+        <header>
+            <!--header top=============-->
+            <div class="header-top">
+
+                <!-- menu-icon*********************** -->
+                <label for="menu-btn" class="menu-icon">
+                    <span class="nav-icon"></span>
+                </label>
+
+                <!--location-->
+                <div class="nav-location">
+                    <a href="#">
+                        <i class="fa-solid fa-location-dot my-loc"></i>
+                        Store Locate
+                    </a>
+                </div>
+
+                <!--logo-->
+                <a href="#" class="logo">
+                    <img src="images/new.png" alt=" logo" />
+                </a>
+
+                <!--nav btns-->
+                <div class="nav-btns">
+                    <a href="javascript:void(0);" class="nav-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+                    <!--user-->
+                    <a href="javascript:void(0);" class="nav-user">
+                        <i class="fa-regular fa-user"></i>
+                    </a>
+                    <!--cart-->
+                    <a href="cart.html" class="nav-cart">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>0</span>
+                    </a>
+                </div>
+            </div>
+            <!--navigation=====================-->
+            <nav class="navigation">
+                <!--menu-->
+                <ul class="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#category">Category</a></li>
+                    <li><a href="#shopping-banner">Shop</a></li>
+                    <li>
+                        <a href="#popular">Popular</a>
+                        <span class="nav-label">Hot Offer</span>
+                    </li>
+                    <li><a href="#mainItems">Items</a></li>
+                </ul>
+            </nav>
+
+        </header>
+        <!--content================-->
+        <div class="main-content">
+            <div class="main-content-text">
+                <strong>Gift Collection</strong>
+                <h1>Make <br />Every Moment A Gift</h1>
+                <p>Find unique gifts, flowers, perfumes, chocolates, and more for every special occasion. </p>
+            </div>
+            <div class="main-content-img">
+            </div>
+        </div>
+
+    </section>
+
+    <!--search bar=====================-->
+    <div class="search-bar">
+        <form class="search-input">
+            <input type="text" name="search" placeholder="Search For Products" />
+            <!--cancel btn-->
+            <a href="javascript:void(0);" class="search-cancel">
+                <i class="fa-solid fa-xmark"></i>
+            </a>
+        </form>
+
+    </div>
+
+    <!-- ==login-and-Signup -->
+    <div class="form">
+        <!-- login-form********-->
+        <div class="login-form">
+            <a href="javascript:void(0);" class="form-cancel">
+                <i class="fa-solid fa-xmark closing"></i>
+            </a>
+            <!-- heading -->
+            <strong>Log In</strong>
+            <!-- inputs -->
+            <form>
+                <input type="email" name="email" placeholder="Example@gmail.com" required />
+                <input type="password" name="password" placeholder="Password" required />
+                <input type="submit" value="Log In" />
+            </form>
+            <div class="form-btns">
+                <a href="#" class="forget">Forget Your Password?</a>
+                <a href="javascript:void(0);" class="sign-up-btn">Create Account</a>
+            </div>
+        </div>
+
+        <!-- Signup form********-->
+        <div class="sign-up-form">
+            <a href="javascript:void(0);" class="form-cancel">
+                <i class="fa-solid fa-xmark closing"></i>
+            </a>
+            <!-- heading -->
+            <strong>Sign Up</strong>
+            <!-- inputs -->
+            <form>
+                <input type="text" name="fullname" placeholder="Full Name" required />
+                <input type="email" name="email" placeholder="Example@gmail.com" required />
+                <input type="password" name="password" placeholder="Password" required />
+                <input type="submit" value="Sign Up" />
+            </form>
+            <!-- btns -->
+            <div class="form-btns">
+                <a href="javascript:void(0);" class="already-account">Already Have An Account?</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Category=============================== -->
+    <section id="category">
+        <!-- box1 -->
+        <a href="#" class="category-box" data-category="vase">
+            <!-- img -->
+            <div class="category-box-img">
+                <img src="images/vase.jpg" alt="Flowers In Vase">
+            </div>
+            <!-- text -->
+            <strong>Flowers In Vase</strong>
+        </a>
+        <!-- box2 -->
+        <a href="#" class="category-box" data-category="gifts">
+            <!-- img -->
+            <div class="category-box-img">
+                <img src="images/gft.jpeg" alt="Gift">
+            </div>
+            <!-- text -->
+            <strong>Gifts</strong>
+        </a>
+        <!-- box3 -->
+        <a href="#" class="category-box" data-category="perfumes">
+            <!-- img -->
+            <div class="category-box-img">
+                <img src="images/perf.jpg" alt="Perfumes">
+            </div>
+            <!-- text -->
+            <strong>Perfumes</strong>
+        </a>
+        <!-- box4 -->
+        <a href="#" class="category-box" data-category="jewelry">
+            <!-- img -->
+            <div class="category-box-img">
+                <img src="images/nklss.jpeg" alt="Jewelry">
+            </div>
+            <!-- text -->
+            <strong>Jewelry</strong>
+        </a>
+        <!-- box5 -->
+        <a href="#" class="category-box" data-category="chocolates">
+            <!-- img -->
+            <div class="category-box-img">
+                <img src="images/chclt2.jpg" alt="Chocolates">
+            </div>
+            <!-- text -->
+            <strong>Chocolates</strong>
+        </a>
+        <!-- box6 -->
+        <a href="#" class="category-box" data-category="watches">
+            <!-- img -->
+            <div class="category-box-img">
+                <img src="images/wtch (2).jpeg" alt="Watches">
+            </div>
+            <!-- text -->
+            <strong>Watches</strong>
+        </a>
+    </section>
+
+    <!-- ==popular============================== -->
+
+    <section id="popular">
+
+        <!-- heading *************** -->
+        <h2 id="popular-title">Popular Items</h2>
+        <!-- Grid/List button -->
+
+        <div class="view-toggle">
+            <button id="grid-view-btn" class="view-btn active-view">Grid View</button>
+            <button id="list-view-btn" class="view-btn">List View</button>
+        </div>
+    <!-- container ***************-->
+    <div class="popular-dress-container">
+        <!--product container =======================-->
+        <div class="popular-product-container">
+            <!-- 1box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/Miss Dior.jpg" alt="product">
+                    <span>New</span>
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Miss-Dior Perfume</a>
+                    <span>80$ <del>100$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- box2 -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/lily.png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Peace Lily Vase</a>
+                    <span>20$ <del>40$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 3box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/chclt.jpg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title" id="titleId">Chocolate Box</a>
+                    <span>40$ <del>80$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 4box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/ergns.jpeg" alt="product">
+                    <span>New</span>
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title" id="titleId">Earrings</a>
+                    <span>10$ <del>20$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 5box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/gftbx.jpeg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Gift Box</a>
+                    <span>50$ <del>80$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/j1 (2).jpeg" alt="product">
+                    <span>New</span>
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Emerald Nickles</a>
+                    <span>10$ <del>25$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 6box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/crd (2).jpeg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Gift Card</a>
+                    <span>5$ <del>10$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- banner==================================== -->
+        <div class="popular-banner">
+            <!-- text -->
+            <div class="popular-banner-text">
+                <a href="#mainItems"><b>Shop Now</b></a>
+            </div>
+            <!-- img -->
+            <div class="popular-banner-img">
+                <img src="images/banner.webp" alt="Banner" />
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- Shopping banner=========================== -->
+    <section id="shopping-banner">
+        <div class="shopping-banner-container">
+            <!-- text -->
+            <div class="shopping-banner-text">
+                <strong>Collection</strong>
+                <h3>Beautiful Flower Pot</h3>
+                <p>Discover flowers, perfumes, chocolates, jewelry, and special gifts made for every occasion.</p>
+                <a href="#mainItems">Shop Now</a>
+            </div>
+            <!-- img -->
+            <div class="shopping-banner-img">
+                <img src="images/shoes-bag.png" alt="banner">
+            </div>
+        </div>
+    </section>
+
+    <!-- Flower Vase =============================================== -->
+    <section id="mainItems" class="souviners">
+        <!-- heading************************* -->
+        <h2>Flowers Vase</h2>
+
+        <!-- container ********************************************-->
+        <div class="souviners-product-container">
+            <!-- 1box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/jsnm2.jpeg" alt="product">
+                    <span>New</span>
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Jasmin Vase</a>
+                    <span>25$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- box2 -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/tlp.jpeg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Tulip Vase</a>
+                    <span>25$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 3box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/rose vase.jpg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Rose Vase</a>
+                    <span>25$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 4box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/lily2.jpeg" alt="product">
+                    <span>New</span>
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Lily Vase</a>
+                    <span>20$ <del>40$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Gifts ===================================================== -->
+    <section class="souviners">
+        <!-- heading************************* -->
+        <h2>Gifts</h2>
+
+        <!-- container ********************************************-->
+        <div class="souviners-product-container">
+            <!-- 1box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/gftbx.jpeg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Gift Box</a>
+                    <span>80$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- box2 -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/gftbx2.jpeg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Gift Box</a>
+                    <span>80$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 3box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/cndl.jpg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Candle</a>
+                    <span>20$ <del>40$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 4box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/flwr.jpeg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Flower Bouquet</a>
+                    <span>20$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Perfumes==================================================== -->
+    <section class="souviners">
+        <!-- heading************************* -->
+        <h2>Perfume</h2>
+
+        <!-- container ********************************************-->
+        <div class="souviners-product-container">
+            <!-- 1box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/perf2.png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Rose Perfume</a>
+                    <span>60$ <del>90</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- box2 -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/Miss Dior.jpg" alt="product">
+                    <span>New</span>
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Miss-Dior Perfume</a>
+                    <span>80$ <del>100</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 3box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/product.png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Luxury Perfume</a>
+                    <span>75$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 4box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/product3.png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Flower Perfume</a>
+                    <span>20$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 5box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/product6.png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Perfume</a>
+                    <span>100$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 6box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/product5.png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Perfume</a>
+                    <span>100$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Jewelry ==================================================-->
+    <section class="souviners">
+        <!-- heading************************* -->
+        <h2>Jewelry</h2>
+
+        <!-- container ********************************************-->
+        <div class="souviners-product-container">
+            <!-- 1box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/brclt.jpeg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Braclete</a>
+                    <span>20$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- box2 -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/rng.jpeg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Golden Ring</a>
+                    <span>20$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 3box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/j1 (2).jpeg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Candle</a>
+                    <span>10$ <del>25$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 4box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/ergns.jpeg" alt="product">
+                    <span>New</span>
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Earrings</a>
+                    <span>10$ <del>20$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Chocolate ================================================= -->
+    <section class="souviners">
+        <!-- heading************************* -->
+        <h2>Chocolate</h2>
+
+        <!-- container ********************************************-->
+        <div class="souviners-product-container">
+            <!-- 1box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/chclt.jpg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Chocolate</a>
+                    <span>70$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- box2 -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/ch2.png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Chocolate</a>
+                    <span>70$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 3box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/ch3.png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Chocolate</a>
+                    <span>50$ <del>70$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 4box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/chocolate.png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Chocolate </a>
+                    <span>70$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 5box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/ch5.png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Chocolate </a>
+                    <span>70$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 6box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/ch6.png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Chocolate </a>
+                    <span>70$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- Watches ====================================================-->
+    <section class="souviners">
+        <!-- heading************************* -->
+        <h2>Watches</h2>
+
+        <!-- container ********************************************-->
+        <div class="souviners-product-container">
+            <!-- 1box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/wtch2.jpeg" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Watche </a>
+                    <span>90$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- box2 -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/w (1).png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Watche </a>
+                    <span>90$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 3box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/w (2).png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title">Watche</a>
+                    <span>75$ <del>90$</del></span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 4box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/w (3).png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title"> Watche</a>
+                    <span>20$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+
+
+            <!-- 5box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/w (4).png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title"> Watche</a>
+                    <span>90$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- 6box -->
+            <div class="product-box">
+                <!-- img -->
+                <a href="#" class="product-box-img">
+                    <img src="images/w (5).png" alt="product">
+                </a>
+                <!-- text -->
+                <div class="product-box-text">
+                    <a href="#" class="product-text-title"> Watche</a>
+                    <span>90$</span>
+                    <a href="#" class="product-cart-btn">
+                        Add To Cart
+                        <i class="fa-solid fa-bag-shopping my-cart"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- services=================================================== -->
+    <section class="services">
+        <!-- service box -->
+        <div class="service-box">
+            <i class="fa-solid fa-truck-fast serve"></i>
+            <span>Free Shipping</span>
+            <p>Free Shipping for all orders</p>
+        </div>
+        <!-- service box -->
+        <div class="service-box">
+            <i class="fa-solid fa-headphones sup"></i>
+            <span>Support 24/7</span>
+            <p>We Support 24h a day</p>
+        </div>
+        <!-- service box -->
+        <div class="service-box">
+            <i class="fa-solid fa-rotate back"></i>
+            <span>100% Money Back</span>
+            <p>you have 2 weeks to return</p>
+        </div>
+    </section>
+
+    <!-- Footer======================================================= -->
+    <footer>
+        <div class="footer-container">
+            <!-- company-box ****************-->
+            <div class="footer-company-box">
+                <!-- logo -->
+                <a href="#" class="footer-logo">
+                    <img src="images/new.png" alt="logo" />
+                </a>
+                <p><b>Our media</b></p>
+                <!-- social -->
+                <div class="footer-social">
+                    <!-- facebook -->
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f face"></i>
+                    </a>
+                    <!-- insta -->
+                    <a href="#">
+                        <i class="fa-brands fa-instagram insta"></i>
+                    </a>
+                    <!-- X -->
+                    <a href="#">
+                        <i class="fa-brands fa-x-twitter twtr"></i>
+                    </a>
+                    <!-- youtube -->
+                    <a href="#">
+                        <i class="fa-brands fa-youtube yt"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- link******************************** -->
+            <div class="footer-link-box">
+                <strong>Main Link's</strong>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Category</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Popular</a></li>
+                    <li><a href="#">Items</a></li>
+                </ul>
+            </div>
+            <!-- link******************************** -->
+            <div class="footer-link-box">
+                <strong>Main Link's</strong>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">X</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+
+            <!-- subscribe******************* -->
+            <div class="footer-subscribe">
+                <strong>Subscribe Now</strong>
+                <form class="subscribe-box">
+                    <input type="email" placeholder="Example@gmail.com" name="subscribe" required />
+                    <button>Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <!--bottom ********************************** -->
+        <div class="footer-bottom">
+            <span>Made By Going-To Internet</span>
+            <span>© Copyright 2024 - Going-To Internet</span>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
